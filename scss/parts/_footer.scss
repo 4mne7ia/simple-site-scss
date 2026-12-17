@@ -1,0 +1,19 @@
+@use '../vars' as *;
+
+.footer {
+    background-color: $accent-color;
+    color: #fff;
+    padding-block: 3.125rem;
+
+    &__title {
+        margin: 0 0 1.25rem;
+        font-size: 1.3125rem;
+        font-weight: 500;
+        line-height: 1.2;
+    }
+
+    &__copyright {
+        margin: 0;
+        font-size: 0.8125rem;
+    }
+}

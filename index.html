@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple site</title>
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <header class="header container">
+    <nav aria-label="Головна навігація">
+      <ul class="header__list header__list--wide">
+        <li><a href="#home" class="header__link header__link--active">Home</a></li>
+        <li><a href="#about" class="header__link">About</a></li>
+        <li><a href="#works" class="header__link">Works</a></li>
+        <li><a href="#process" class="header__link">Process</a></li>
+        <li><a href="#contacts" class="header__link">Contacts</a></li>
+      </ul>
+      <details class="menu">
+        <summary class="menu__toggle" aria-label="Меню"><span></span><span></span><span></span></summary>
+        <ul class="header__list menu__list">
+          <li><a href="#home" class="header__link header__link--active">Home</a></li>
+          <li><a href="#about" class="header__link">About</a></li>
+          <li><a href="#works" class="header__link">Works</a></li>
+          <li><a href="#process" class="header__link">Process</a></li>
+          <li><a href="#contacts" class="header__link">Contacts</a></li>
+        </ul>
+      </details>
+    </nav>
+  </header>
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero__wrap">
+        <h1 class="hero__title">Design and Layout</h1>
+        <p class="hero__description">Lorem Ipsum is a placeholder text commonly used in printing and web design. Lorem
+          Ipsum has been the standard dummy text for Latin scripts since the 16th century.</p>
+        <button type="button" class="button">WRITE TO ME</button>
+      </div>
+    </section>
+    <section class="about container" id="about">
+      <div class="about__wrap">
+        <h2 class="section-title">About Me</h2>
+        <p class="about__description">Lorem Ipsum is a placeholder text commonly used in printing and web design. Lorem
+          Ipsum has been the standard dummy text for Latin scripts since the 16th century.</p>
+      </div>
+    </section>
+    <section class="projects container" id="works">
+      <ul class="projects__list">
+        <li class="projects__item">
+          <img class="projects__img" src="./png/project-icon.png" alt="">
+          <strong class="projects__number">40+</strong>
+          <h3 class="projects__name">Projects</h3>
+        </li>
+        <li class="projects__item">
+          <img class="projects__img" src="./png/project-icon.png" alt="">
+          <strong class="projects__number">40+</strong>
+          <h3 class="projects__name">Projects</h3>
+        </li>
+        <li class="projects__item">
+          <img class="projects__img" src="./png/project-icon.png" alt="">
+          <strong class="projects__number">40+</strong>
+          <h3 class="projects__name">Projects</h3>
+        </li>
+        <li class="projects__item">
+          <img class="projects__img" src="./png/project-icon.png" alt="">
+          <strong class="projects__number">40+</strong>
+          <h3 class="projects__name">Projects</h3>
+        </li>
+        <li class="projects__item">
+          <img class="projects__img" src="./png/project-icon.png" alt="">
+          <strong class="projects__number">40+</strong>
+          <h3 class="projects__name">Projects</h3>
+        </li>
+        <li class="projects__item">
+          <img class="projects__img" src="./png/project-icon.png" alt="">
+          <strong class="projects__number">40+</strong>
+          <h3 class="projects__name">Projects</h3>
+        </li>
+      </ul>
+    </section>
+    <section class="work container" id="process">
+      <div class="work__wrap">
+        <h2 class="section-title">How I Work</h2>
+        <p class="work__description">Lorem Ipsum is a placeholder text commonly used in printing and web design. Lorem
+          Ipsum has been the standard dummy text for Latin scripts since the 16th century.</p>
+      </div>
+      <div class="work__video">
+        <img src="./png/video-img.jpg" alt="Video Work">
+        <button type="button" class="work__play" aria-label="Play video">
+          <img src="./png/play-button.png" alt="">
+        </button>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <h3 class="footer__title">Ostap Ivanenko</h3>
+      <p class="footer__copyright">© 2018. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+
+</html>

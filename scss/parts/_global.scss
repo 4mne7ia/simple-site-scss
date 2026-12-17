@@ -1,0 +1,54 @@
+@use '../vars' as *;
+@use '../mixins/equal-paddings' as spacing;
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.64;
+    background: $main-bg;
+    color: $text-color;
+    overflow-wrap: break-word;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    @include spacing.equal-paddings(max(1rem, calc(50% - var(--container-size) / 2)));
+}
+
+:focus-visible {
+    outline: 3px solid $accent-color;
+    outline-offset: 4px;
+}
+
+.projects,
+.footer,
+.work__video {
+    & :focus-visible {
+        outline-color: #fff;
+    }
+}

@@ -1,0 +1,19 @@
+@use '../vars' as *;
+@use '../mixins/equal-paddings' as spacing;
+
+.button {
+    max-width: 100%;
+    background-color: $accent-color;
+    color: #fff;
+    padding-block: clamp(1rem, 3vw, 1.4375rem);
+    @include spacing.equal-paddings(clamp(2rem, 8vw, 3.4375rem));
+    border: none;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+
+    &:hover {
+        background-color: #243d5c;
+        transform: translateY(-2px);
+    }
+}

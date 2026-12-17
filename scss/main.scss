@@ -1,0 +1,15 @@
+@use 'normalize';
+
+@use 'vars';
+@use 'parts/global';
+@use 'parts/button';
+
+@use 'parts/header';
+@use 'parts/hero';
+@use 'parts/about';
+@use 'parts/projects';
+@use 'parts/work';
+@use 'parts/footer';
+
+@use 'media/tablet';
+@use 'media/mobile';

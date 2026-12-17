@@ -1,0 +1,46 @@
+@use '../vars' as *;
+@use '../mixins/equal-paddings' as *;
+
+.projects {
+    background-color: $accent-color;
+    color: #fff;
+
+    &__list {
+        display: grid;
+        grid-template-columns: repeat(6, max-content);
+        justify-content: space-between;
+        gap: 1.875rem 1rem;
+        margin: 0;
+        padding: 0;
+        @include equal-paddings(1rem);
+        list-style: none;
+    }
+
+    &__item {
+        display: grid;
+        grid-template-columns: 3.125rem auto;
+        column-gap: clamp(0.75rem, 2vw, 1.25rem);
+        row-gap: 0.625rem;
+        align-items: center;
+    }
+
+    &__img {
+        grid-row: span 2;
+    }
+
+    &__number,
+    &__name {
+        margin: 0;
+        line-height: normal;
+    }
+
+    &__number {
+        font-size: clamp(1.5rem, 1rem + 2vw, 2rem);
+        font-weight: 500;
+    }
+
+    &__name {
+        font-size: 1rem;
+        font-weight: 400;
+    }
+}

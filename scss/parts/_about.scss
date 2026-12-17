@@ -1,0 +1,30 @@
+@use '../vars' as *;
+
+.about,
+.projects,
+.work {
+    padding-block: var(--section-space);
+}
+
+.about,
+.work {
+    background-color: #fff;
+    text-align: center;
+
+    &__wrap {
+        max-width: 33.75rem;
+        margin-inline: auto;
+    }
+
+    &__description {
+        margin: 0;
+    }
+}
+
+.section-title {
+    margin: 0 0 clamp(1.5rem, 5vw, 3.125rem);
+    font-size: clamp(1.625rem, 1.25rem + 1.6vw, 2rem);
+    line-height: 1.25;
+    font-weight: 500;
+    color: $text-dark-color;
+}

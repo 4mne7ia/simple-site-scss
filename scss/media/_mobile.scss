@@ -1,0 +1,22 @@
+@media (max-width: 480px) {
+    .projects__list {
+        grid-template-columns: repeat(2, max-content);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+
+    .button:hover {
+        transform: none;
+    }
+
+    .work__play:hover {
+        scale: 1;
+    }
+}

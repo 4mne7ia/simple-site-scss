@@ -1,0 +1,41 @@
+@use '../vars' as *;
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding-top: 5rem;
+
+    &__list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.25rem clamp(1.5rem, 4vw, 3.125rem);
+    }
+
+    &__link {
+        text-transform: uppercase;
+        color: $text-dark-color;
+        letter-spacing: 0.1em;
+        text-decoration: underline transparent;
+        text-underline-offset: 0.3em;
+        transition: color 0.3s, text-decoration-color 0.3s;
+
+        &:hover,
+        &:focus-visible {
+            text-decoration-color: currentColor;
+        }
+
+        &--active {
+            font-weight: 500;
+            color: $accent-color;
+        }
+    }
+}
+
+.menu {
+    display: none;
+}
